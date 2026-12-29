@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 128" fill="none">
+  <defs>
+    <radialGradient id="brassBody" cx="32%" cy="22%" r="82%">
+      <stop offset="0%" stop-color="#fbe9b4"/>
+      <stop offset="24%" stop-color="#e4c45e"/>
+      <stop offset="58%" stop-color="#c09222"/>
+      <stop offset="100%" stop-color="#6a470c"/>
+    </radialGradient>
+    <linearGradient id="brassRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8e7b0"/>
+      <stop offset="42%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#7a5410"/>
+    </linearGradient>
+    <radialGradient id="oilPool" cx="48%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#f6c85a"/>
+      <stop offset="52%" stop-color="#c47a12"/>
+      <stop offset="100%" stop-color="#6e3606"/>
+    </radialGradient>
+    <linearGradient id="baseMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#8a6414"/>
+      <stop offset="100%" stop-color="#5a3a0a"/>
+    </linearGradient>
+    <filter id="softShadow" x="-18%" y="-18%" width="136%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.2" flood-color="#1a0508" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <ellipse cx="100" cy="120" rx="52" ry="6" fill="rgba(20,4,8,0.3)"/>
+  <g filter="url(#softShadow)">
+    <ellipse cx="100" cy="104" rx="30" ry="7" fill="url(#baseMetal)"/>
+    <path d="M72 86c3 16 53 16 56 0 0 8-12 16-28 16s-28-8-28-16z" fill="#7a5410"/>
+    <path d="M28 50c6 42 138 42 144 0-24 18-120 18-144 0z" fill="url(#brassBody)"/>
+    <path d="M40 58c18 22 102 22 120 0" fill="none" stroke="rgba(255,236,179,0.4)" stroke-width="2.2"/>
+    <ellipse cx="100" cy="50" rx="68" ry="16" fill="url(#brassRim)"/>
+    <ellipse cx="100" cy="52.5" rx="54" ry="11.5" fill="#5e3a0a"/>
+    <ellipse cx="100" cy="53.5" rx="48" ry="9.5" fill="url(#oilPool)"/>
+    <ellipse cx="86" cy="50.5" rx="16" ry="3.2" fill="rgba(255,224,130,0.3)"/>
+    <path d="M156 48c16-2 26 6 20 14-8-4-16-5-22-8z" fill="url(#brassBody)"/>
+    <rect x="98.3" y="40" width="3.4" height="16" rx="1.5" fill="#2f1c0c"/>
+    <ellipse cx="100" cy="40.2" rx="2.3" ry="1.5" fill="#24160a"/>
+  </g>
+</svg>

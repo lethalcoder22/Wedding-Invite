@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#3b0a14" />
+  <meta name="description" content="Wedding invitation of Nikunj and Anshika — Engagement on 7 February 2027 and Wedding on 10 February 2027 in Ghaziabad." />
+  <title>Nikunj & Anshika | Shubh Vivah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+  <div class="gold-dust" aria-hidden="true"></div>
+  <div class="hanging-lamps" aria-hidden="true">
+    <div class="lamp lamp-kandil l1">
+      <span class="lamp-glow"></span>
+      <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+      <img src="assets/kandil.svg" alt="" />
+    </div>
+    <div class="lamp lamp-kandil l2">
+      <span class="lamp-glow"></span>
+      <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+      <img src="assets/kandil.svg" alt="" />
+    </div>
+    <div class="lamp lamp-kandil l3">
+      <span class="lamp-glow"></span>
+      <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+      <img src="assets/kandil.svg" alt="" />
+    </div>
+    <div class="lamp lamp-kandil l4">
+      <span class="lamp-glow"></span>
+      <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+      <img src="assets/kandil.svg" alt="" />
+    </div>
+  </div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Play wedding music">
+    <span class="music-icon" aria-hidden="true">ॐ</span>
+    <span class="music-label">Om</span>
+  </button>
+
+  <!-- Opening palace doors -->
+  <section class="opening" id="opening" aria-label="Open the invitation">
+    <div class="opening-glow"></div>
+    <div class="door door-left">
+      <div class="door-panel">
+        <div class="door-arch"></div>
+        <div class="door-jali"></div>
+        <div class="door-knob"></div>
+      </div>
+    </div>
+    <div class="door door-right">
+      <div class="door-panel">
+        <div class="door-arch"></div>
+        <div class="door-jali"></div>
+        <div class="door-knob"></div>
+      </div>
+    </div>
+    <div class="opening-lamps" aria-hidden="true">
+      <div class="lamp lamp-stand">
+        <span class="lamp-glow"></span>
+        <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+        <img src="assets/standing-lamp.svg" alt="" />
+      </div>
+      <div class="lamp lamp-stand">
+        <span class="lamp-glow"></span>
+        <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+        <img src="assets/standing-lamp.svg" alt="" />
+      </div>
+    </div>
+    <button class="seal-btn" id="openInvite" type="button">
+      <span class="seal-ring"></span>
+      <span class="seal-core">
+        <span class="seal-om">ॐ</span>
+        <span class="seal-mono">N · A</span>
+      </span>
+      <span class="seal-hint">Tap to open</span>
+    </button>
+    <p class="opening-kicker">शुभ विवाह</p>
+    <p class="opening-sub">A royal invitation awaits</p>
+  </section>
+
+  <!-- Landing -->
+  <main class="stage hidden" id="home">
+    <div class="bandhanwar" aria-hidden="true">
+      <img src="assets/garland.svg" alt="" />
+    </div>
+
+    <header class="hero">
+      <p class="blessing hindi">॥ श्री गणेशाय नमः ॥</p>
+      <img class="gold-divider" src="assets/divider.svg" alt="" aria-hidden="true" />
+      <p class="eyebrow">Together with their families</p>
+
+      <div class="portrait-wrap">
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="jharokha">
+          <span class="jharokha-finial" aria-hidden="true"></span>
+          <img src="Public/couple-cutout.png" alt="Nikunj and Anshika" class="couple-photo" />
+        </div>
+        <div class="lamp lamp-diya diya-left" aria-hidden="true">
+          <span class="lamp-glow"></span>
+          <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+          <img src="assets/diya.svg" alt="" />
+        </div>
+        <div class="lamp lamp-diya diya-right" aria-hidden="true">
+          <span class="lamp-glow"></span>
+          <span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span>
+          <img src="assets/diya.svg" alt="" />
+        </div>
+      </div>
+
+      <h1 class="couple-names">
+        <span class="name">Nikunj</span>
+        <span class="amp">&amp;</span>
+        <span class="name">Anshika</span>
+      </h1>
+      <p class="hero-line">request the honour of your presence</p>
+      <p class="hero-place">Ghaziabad · February 2027</p>
+    </header>
+
+    <section class="invite-choice" aria-label="Choose an invitation">
+      <img class="gold-divider" src="assets/divider.svg" alt="" aria-hidden="true" />
+      <p class="choice-title">Choose your invitation</p>
+      <div class="choice-grid">
+        <button class="invite-card engagement-card" type="button" data-open="engagement">
+          <span class="card-ornament ring-ornament" aria-hidden="true"></span>
+          <span class="card-kicker">Ring Ceremony</span>
+          <span class="card-title">Engagement</span>
+          <span class="card-date">Sunday · 7 February 2027</span>
+          <span class="card-meta">2:00 PM · VVIP Suites</span>
+          <span class="card-cta">Open Invitation</span>
+        </button>
+
+        <button class="invite-card wedding-card" type="button" data-open="wedding">
+          <span class="card-ornament mandap-ornament" aria-hidden="true"></span>
+          <span class="card-kicker">Shubh Vivah</span>
+          <span class="card-title">Wedding</span>
+          <span class="card-date">Wednesday · 10 February 2027</span>
+          <span class="card-meta">8:00 PM · Sukh Sagar</span>
+          <span class="card-cta">Open Invitation</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="diya-row" aria-hidden="true">
+      <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+      <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+      <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+      <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+      <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+    </div>
+
+    <footer class="home-foot">
+      <p>With love, duas and a thousand marigold blessings</p>
+      <p class="credit">Om chant by deepbimali, CC BY 3.0</p>
+    </footer>
+  </main>
+
+  <!-- Engagement invitation -->
+  <section class="invite-view hidden" id="engagement" aria-labelledby="engageTitle">
+    <button class="back-btn" type="button" data-back>← Back</button>
+    <article class="scroll-card saffron-scroll">
+      <div class="scroll-rod top" aria-hidden="true"></div>
+      <div class="card-inner">
+        <img class="corner c-tl" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-tr" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-bl" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-br" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <p class="blessing hindi">॥ श्री गणेशाय नमः ॥</p>
+        <img class="gold-divider" src="assets/divider.svg" alt="" aria-hidden="true" />
+        <p class="invite-kicker">The Engagement Ceremony</p>
+        <div class="mini-portrait">
+          <img src="Public/couple-portrait.png" alt="Nikunj and Anshika" />
+        </div>
+        <h2 id="engageTitle" class="invite-names">Nikunj <span>&amp;</span> Anshika</h2>
+        <p class="invite-lead">are delighted to invite you to celebrate their engagement</p>
+
+        <div class="family-block">
+          <div>
+            <p class="family-role">Son of</p>
+            <p>Mr. Narendra Sharma</p>
+            <p>&amp; Mrs. Kiran Sharma</p>
+          </div>
+          <div class="family-divider" aria-hidden="true">
+            <img src="assets/divider.svg" alt="" />
+          </div>
+          <div>
+            <p class="family-role">Daughter of</p>
+            <p>Mr. Sanjay Sharma</p>
+            <p>&amp; Mrs. Kiran Sharma</p>
+          </div>
+        </div>
+
+        <div class="event-panel">
+          <p class="event-label">Save the afternoon</p>
+          <p class="event-date">Sunday, 7<sup>th</sup> February 2027</p>
+          <p class="event-time">2:00 PM onwards</p>
+          <p class="event-venue">VVIP Suites</p>
+          <p class="event-address">Raj Nagar Extension, Ghaziabad</p>
+        </div>
+
+        <div class="countdown" data-countdown="2027-02-07T14:00:00+05:30">
+          <div><strong data-unit="days">--</strong><span>Days</span></div>
+          <div><strong data-unit="hours">--</strong><span>Hours</span></div>
+          <div><strong data-unit="mins">--</strong><span>Mins</span></div>
+          <div><strong data-unit="secs">--</strong><span>Secs</span></div>
+        </div>
+
+        <div class="action-row">
+          <a class="gold-btn" href="https://www.google.com/maps/search/?api=1&query=VVIP+Suites+Raj+Nagar+Extension+Ghaziabad" target="_blank" rel="noopener">View Venue</a>
+          <button class="ghost-btn" type="button" data-calendar="engagement">Add to Calendar</button>
+        </div>
+
+        <div class="card-diyas" aria-hidden="true">
+          <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+          <div class="lamp lamp-stand lamp-stand-sm"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/standing-lamp.svg" alt="" /></div>
+          <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+        </div>
+
+        <p class="invite-close">Your presence will make this beginning even more beautiful.</p>
+        <p class="invite-sign hindi">सप्रेम निमंत्रण</p>
+      </div>
+      <div class="scroll-rod bottom" aria-hidden="true"></div>
+    </article>
+  </section>
+
+  <!-- Wedding invitation -->
+  <section class="invite-view hidden" id="wedding" aria-labelledby="weddingTitle">
+    <button class="back-btn" type="button" data-back>← Back</button>
+    <article class="scroll-card maroon-scroll">
+      <div class="scroll-rod top" aria-hidden="true"></div>
+      <div class="card-inner">
+        <img class="corner c-tl" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-tr" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-bl" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <img class="corner c-br" src="assets/paisley-corner.svg" alt="" aria-hidden="true" />
+        <p class="blessing hindi">॥ श्री गणेशाय नमः ॥</p>
+        <img class="gold-divider" src="assets/divider.svg" alt="" aria-hidden="true" />
+        <p class="invite-kicker">The Wedding Ceremony</p>
+        <div class="mini-portrait">
+          <img src="Public/couple-portrait.png" alt="Nikunj and Anshika" />
+        </div>
+        <h2 id="weddingTitle" class="invite-names">Nikunj <span>&amp;</span> Anshika</h2>
+        <p class="invite-lead">With the blessings of the Almighty and our respected elders,<br />we request the honour of your gracious presence</p>
+
+        <div class="family-block">
+          <div>
+            <p class="family-role">Groom's Parents</p>
+            <p>Mr. Narendra Sharma</p>
+            <p>&amp; Mrs. Kiran Sharma</p>
+          </div>
+          <div class="family-divider" aria-hidden="true">
+            <img src="assets/divider.svg" alt="" />
+          </div>
+          <div>
+            <p class="family-role">Bride's Parents</p>
+            <p>Mr. Sanjay Sharma</p>
+            <p>&amp; Mrs. Kiran Sharma</p>
+          </div>
+        </div>
+
+        <p class="invite-rite">cordially invite you to the wedding of their beloved children</p>
+        <p class="rite-names">Nikunj <span>weds</span> Anshika</p>
+
+        <div class="event-panel">
+          <p class="event-label">The auspicious evening</p>
+          <p class="event-date">Wednesday, 10<sup>th</sup> February 2027</p>
+          <p class="event-time">8:00 PM onwards</p>
+          <p class="event-venue">Sukh Sagar</p>
+          <p class="event-address">Ghaziabad</p>
+        </div>
+
+        <div class="countdown" data-countdown="2027-02-10T20:00:00+05:30">
+          <div><strong data-unit="days">--</strong><span>Days</span></div>
+          <div><strong data-unit="hours">--</strong><span>Hours</span></div>
+          <div><strong data-unit="mins">--</strong><span>Mins</span></div>
+          <div><strong data-unit="secs">--</strong><span>Secs</span></div>
+        </div>
+
+        <div class="action-row">
+          <a class="gold-btn" href="https://www.google.com/maps/search/?api=1&query=Sukh+Sagar+Ghaziabad" target="_blank" rel="noopener">View Venue</a>
+          <button class="ghost-btn" type="button" data-calendar="wedding">Add to Calendar</button>
+        </div>
+
+        <div class="card-diyas" aria-hidden="true">
+          <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+          <div class="lamp lamp-stand lamp-stand-sm"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/standing-lamp.svg" alt="" /></div>
+          <div class="lamp lamp-diya"><span class="lamp-glow"></span><span class="flame"><span class="flame-outer"></span><span class="flame-mid"></span><span class="flame-core"></span><span class="flame-blue"></span></span><img src="assets/diya.svg" alt="" /></div>
+        </div>
+
+        <p class="invite-close">Join us as two families become one, under lights, music and blessings.</p>
+        <p class="invite-sign hindi">शुभ विवाह</p>
+      </div>
+      <div class="scroll-rod bottom" aria-hidden="true"></div>
+    </article>
+  </section>
+
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
